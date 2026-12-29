@@ -33,35 +33,41 @@
 
 ---
 
-## 2. Deployment Produksi (Recommended Cloud Setup)
+## 2. Deployment Online Gratis Tanpa Kartu Kredit (Vercel All-in-One + Neon)
 
-### A. Database (Managed PostgreSQL 16 / Docker)
-1. Jalankan PostgreSQL 16 (`docker compose up -d` atau layanan seperti Neon / Supabase / RDS).
-2. Set `DATABASE_URL` pada environment produksi dan matikan embedded mode (`USE_EMBEDDED_POSTGRES="false"`).
-3. Jalankan migrasi:
-   ```bash
+Repositori sudah dilengkapi `api/index.ts`, `vercel.json`, serta aset statis di `frontend/public/uploads/products/` agar **Frontend React dan Backend Express berjalan sekaligus di Vercel** dengan **Neon PostgreSQL**.
+
+### Langkah 1 — Buat Database di Neon (`neon.tech`)
+1. Daftar/login di https://neon.tech (gratis, tanpa kartu kredit).
+2. Buat project baru (PostgreSQL 16) lalu salin **Connection String** (`postgresql://...?sslmode=require`).
+3. Push skema Prisma & isi data awal (seed) dari komputer Anda ke Neon:
+   ```powershell
+   cd backend
+   $env:DATABASE_URL="<PASTE_CONNECTION_STRING_NEON_ANDA>"
+   $env:USE_EMBEDDED_POSTGRES="false"
    npx prisma db push
    npx tsx prisma/seed.ts
    ```
 
-### B. Backend API (Render / Railway / VPS + Docker)
-- Gunakan `backend/Dockerfile`.
-- Wajib konfigurasi environment variables produksi:
-  - `NODE_ENV=production`
-  - `PORT=4000`
-  - `DATABASE_URL=<production-postgres-url>`
-  - `JWT_SECRET=<random-64-char-secret>`
-  - `CORS_ORIGIN=https://fashionstore.domainanda.com`
-  - `USE_EMBEDDED_POSTGRES=false`
-  - `PAYMENT_WEBHOOK_SECRET=<strong-webhook-secret>`
+### Langkah 2 — Push ke GitHub & Deploy ke Vercel (`vercel.com`)
+1. Pastikan commit terbaru sudah di-push ke GitHub (`git push`).
+2. Login ke https://vercel.com (Hobby plan gratis, tanpa kartu kredit).
+3. Klik **Add New... → Project** → pilih repository GitHub `fashionstore`.
+4. Biarkan **Root Directory** di root (`.`), karena `vercel.json` sudah mengatur build `backend` + `frontend` otomatis.
+5. Tambahkan **Environment Variables** di Vercel:
+   - `NODE_ENV` = `production`
+   - `DATABASE_URL` = *(paste Connection String dari Neon)*
+   - `USE_EMBEDDED_POSTGRES` = `false`
+   - `JWT_SECRET` = *(string acak minimal 32 karakter)*
+   - `JWT_EXPIRES_IN` = `7d`
+   - `PAYMENT_WEBHOOK_SECRET` = *(secret webhook pilihan Anda)*
+6. Klik **Deploy**. Setelah live, uji endpoint `https://<domain-vercel-anda>/api/v1/health` dan buka halaman utama toko!
 
-### C. Frontend SPA (Vercel / Netlify / Nginx)
-- Build command: `npm run build` (output `frontend/dist`).
-- Arahkan proxy `/api` dan `/uploads` ke domain backend produksi (via `vercel.json` rewrites atau Nginx reverse proxy).
+> [!NOTE]
+> Pada mode Vercel Serverless, upload gambar baru oleh Admin disimpan sementara ke `/tmp/uploads` (ephemeral). Seluruh gambar katalog awal tetap tampil permanen melalui `frontend/public/uploads/products/`.
 
-### D. Domain, SSL & Verification
-1. Arahkan DNS `A`/`CNAME` domain ke layanan hosting (Vercel & Render otomatis menyediakan sertifikat SSL/TLS Let's Encrypt; untuk VPS gunakan Nginx + Certbot `certbot --nginx`).
-2. Verifikasi setelah deployment:
-   - `GET https://api.domainanda.com/api/v1/health` mengembalikan `200 OK`.
-   - Login Admin & Customer berfungsi melalui HTTPS.
-   - Uji alur checkout + callback pembayaran sandbox berhasil.
+---
+
+## 3. Alternatif Deployment (Docker / VPS)
+
+Gunakan `docker-compose.yml`, `backend/Dockerfile`, dan `frontend/Dockerfile` untuk deployment kontainer penuh di VPS dengan reverse proxy Nginx + SSL Let's Encrypt (`certbot --nginx`).

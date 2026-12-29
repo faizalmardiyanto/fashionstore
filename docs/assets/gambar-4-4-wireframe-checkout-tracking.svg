@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+  <rect width="1100" height="620" fill="#FAF9F7"/>
+
+  <!-- Top: Checkout -->
+  <rect x="24" y="24" width="1052" height="350" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+  <text x="48" y="58" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">A. Halaman Checkout (/checkout)</text>
+
+  <rect x="48" y="76" width="630" height="82" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="66" y="100" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">1. Alamat Pengiriman (Tersimpan / Alamat Baru)</text>
+  <text x="66" y="122" font-family="Arial, sans-serif" font-size="11" fill="#52525B">(•) Rumah — Rania Putri | Jl. Kemang Raya No. 45, Jakarta Selatan [Utama]</text>
+  <text x="66" y="142" font-family="Arial, sans-serif" font-size="11" fill="#71717A">( ) Kantor — Jl. Jend. Sudirman Kav. 52</text>
+
+  <rect x="48" y="170" width="630" height="86" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="66" y="194" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">2. Metode Pengiriman (Kalkulasi Server-Side)</text>
+  <text x="66" y="216" font-family="Arial, sans-serif" font-size="11" fill="#18181B">(•) Reguler (2-4 hari) — Rp15.000   |   ( ) Express — Rp30.000   |   ( ) Same-Day — Rp45.000</text>
+  <text x="66" y="238" font-family="Arial, sans-serif" font-size="11" fill="#52525B">3. Metode Pembayaran Sandbox: (•) Virtual Account   ( ) QRIS Sandbox   ( ) Kartu Kredit Sandbox</text>
+
+  <rect x="48" y="268" width="630" height="82" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="66" y="294" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8">Halaman Payment Sandbox (/payment/:orderNumber)</text>
+  <text x="66" y="318" font-family="Arial, sans-serif" font-size="11" fill="#1E3A8A">[ Simulasikan Bayar Berhasil (PAID) ]   [ Simulasi Gagal ]   [ Simulasi Kedaluwarsa ]</text>
+
+  <!-- Summary Sidebar -->
+  <rect x="702" y="76" width="350" height="274" rx="12" fill="#FAF9F7" stroke="#D4D4D8"/>
+  <text x="724" y="106" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Ringkasan Pesanan</text>
+  <text x="724" y="136" font-family="Arial, sans-serif" font-size="11" fill="#52525B">Kemeja Linen (M / Putih) x 2          Rp578.000</text>
+  <text x="724" y="160" font-family="Arial, sans-serif" font-size="11" fill="#52525B">Tote Bag Kulit (OS / Cokelat) x 1    Rp459.000</text>
+  <line x1="724" y1="180" x2="1030" y2="180" stroke="#D4D4D8"/>
+  <text x="724" y="204" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Subtotal                             Rp1.037.000</text>
+  <text x="724" y="228" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Ongkos Kirim (Reguler)                 Rp15.000</text>
+  <text x="724" y="260" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#18181B">Total Tagihan                      Rp1.052.000</text>
+  <rect x="724" y="286" width="306" height="42" rx="8" fill="#18181B"/>
+  <text x="877" y="312" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Konfirmasi &amp; Bayar</text>
+
+  <!-- Bottom: Order Tracking -->
+  <rect x="24" y="394" width="1052" height="202" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+  <text x="48" y="428" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">B. Detail &amp; Pelacakan Pesanan (/orders/:orderNumber)</text>
+  <text x="48" y="454" font-family="monospace" font-size="12" font-weight="bold" fill="#18181B">#FS-20261212-A9F2</text>
+  <rect x="850" y="436" width="90" height="24" rx="12" fill="#DCFCE7"/>
+  <text x="895" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">PAID</text>
+  <rect x="950" y="436" width="98" height="24" rx="12" fill="#DBEAFE"/>
+  <text x="999" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">SHIPPED</text>
+
+  <!-- Progress Bars -->
+  <rect x="48" y="480" width="188" height="10" rx="5" fill="#9A5B36"/>
+  <rect x="252" y="480" width="188" height="10" rx="5" fill="#9A5B36"/>
+  <rect x="456" y="480" width="188" height="10" rx="5" fill="#9A5B36"/>
+  <rect x="660" y="480" width="188" height="10" rx="5" fill="#9A5B36"/>
+  <rect x="864" y="480" width="188" height="10" rx="5" fill="#E4E4E7"/>
+  <text x="142" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Menunggu Bayar</text>
+  <text x="346" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Dibayar</text>
+  <text x="550" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Diproses</text>
+  <text x="754" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Dikirim</text>
+  <text x="958" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Selesai</text>
+
+  <rect x="48" y="530" width="1004" height="44" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="66" y="556" font-family="Arial, sans-serif" font-size="12" fill="#1E3A8A">Kurir: JNE Express   •   No. Resi: JNE999888777   |   [ Tombol Batalkan Pesanan jika belum PROCESSING ]   [ Tulis Ulasan jika DELIVERED ]</text>
+</svg>

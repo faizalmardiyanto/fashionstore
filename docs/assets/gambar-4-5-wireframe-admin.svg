@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640">
+  <rect width="1100" height="640" fill="#FAF9F7"/>
+  <rect x="24" y="24" width="1052" height="592" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+
+  <!-- Sidebar -->
+  <rect x="24" y="24" width="230" height="592" rx="14" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="48" y="64" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">Fashion<tspan fill="#9A5B36">Store</tspan></text>
+  <text x="48" y="84" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#71717A">ADMIN CONSOLE</text>
+
+  <rect x="40" y="108" width="198" height="36" rx="8" fill="#18181B"/>
+  <text x="58" y="130" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Dashboard</text>
+  <text x="58" y="168" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Produk &amp; Varian</text>
+  <text x="58" y="204" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Inventaris &amp; Stok</text>
+  <text x="58" y="240" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Pesanan &amp; Resi</text>
+  <text x="58" y="276" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Pelanggan</text>
+  <text x="58" y="312" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Moderasi Ulasan</text>
+  <text x="58" y="348" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Laporan &amp; CSV</text>
+
+  <rect x="40" y="556" width="198" height="36" rx="8" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="139" y="578" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Kembali ke Toko</text>
+
+  <!-- Main Content -->
+  <text x="282" y="64" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#18181B">Admin Dashboard</text>
+  <text x="282" y="84" font-family="Arial, sans-serif" font-size="12" fill="#71717A">Ringkasan performa toko FashionStore</text>
+
+  <!-- KPI Cards -->
+  <rect x="282" y="106" width="182" height="78" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="298" y="134" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Total Pendapatan</text>
+  <text x="298" y="162" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#15803D">Rp1.052.000</text>
+
+  <rect x="480" y="106" width="182" height="78" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="496" y="134" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Total Pesanan</text>
+  <text x="496" y="162" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1D4ED8">12 Order</text>
+
+  <rect x="678" y="106" width="182" height="78" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="694" y="134" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Total Pelanggan</text>
+  <text x="694" y="162" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#B45309">28 User</text>
+
+  <rect x="876" y="106" width="174" height="78" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="892" y="134" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Produk Aktif</text>
+  <text x="892" y="162" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#18181B">10 SKU Induk</text>
+
+  <!-- Low Stock Alert -->
+  <rect x="282" y="200" width="768" height="44" rx="10" fill="#FEF3C7" stroke="#FDE68A"/>
+  <text x="302" y="226" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#B45309">Peringatan: Terdapat 3 varian produk dengan stok menipis (&lt;= 5 unit)  —  Kelola Inventaris -&gt;</text>
+
+  <!-- Sales Chart -->
+  <rect x="282" y="260" width="768" height="162" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="302" y="286" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Statistik Penjualan Harian</text>
+  <rect x="330" y="346" width="42" height="54" rx="4" fill="#9A5B36"/>
+  <rect x="410" y="324" width="42" height="76" rx="4" fill="#9A5B36"/>
+  <rect x="490" y="356" width="42" height="44" rx="4" fill="#9A5B36"/>
+  <rect x="570" y="308" width="42" height="92" rx="4" fill="#9A5B36"/>
+  <rect x="650" y="330" width="42" height="70" rx="4" fill="#9A5B36"/>
+  <rect x="730" y="298" width="42" height="102" rx="4" fill="#18181B"/>
+  <rect x="810" y="318" width="42" height="82" rx="4" fill="#9A5B36"/>
+  <rect x="890" y="340" width="42" height="60" rx="4" fill="#9A5B36"/>
+
+  <!-- Recent Transactions Table -->
+  <rect x="282" y="438" width="768" height="154" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="302" y="464" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Transaksi Terbaru &amp; Manajemen Tabel</text>
+  <line x1="302" y1="482" x2="1030" y2="482" stroke="#E4E4E7"/>
+  <text x="302" y="504" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#71717A">ORDER #               PELANGGAN          TOTAL            STATUS</text>
+  <text x="302" y="532" font-family="monospace" font-size="11" fill="#18181B">FS-20261201-0001      Rania Putri        Rp1.052.000      [DELIVERED]</text>
+  <text x="302" y="560" font-family="monospace" font-size="11" fill="#18181B">FS-20261212-8A1C      Budi Santoso       Rp593.000        [PAID]</text>
+</svg>

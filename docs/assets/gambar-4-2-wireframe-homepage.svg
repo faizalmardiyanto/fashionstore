@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+  <rect width="1100" height="720" fill="#FAF9F7"/>
+  <rect x="24" y="24" width="1052" height="672" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+
+  <!-- Navbar -->
+  <rect x="24" y="24" width="1052" height="58" rx="14" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="52" y="59" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#18181B">Fashion<tspan fill="#9A5B36">Store</tspan></text>
+  <text x="200" y="58" font-family="Arial, sans-serif" font-size="13" fill="#52525B">Katalog   Pakaian   Celana   Sepatu   Tas   Aksesoris</text>
+  <rect x="620" y="39" width="220" height="28" rx="14" fill="#F3F1ED" stroke="#E4E4E7"/>
+  <text x="640" y="57" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Cari kemeja, sepatu, tas...</text>
+  <rect x="860" y="39" width="70" height="28" rx="8" fill="#F3F1ED"/>
+  <text x="895" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Cart (2)</text>
+  <rect x="942" y="39" width="106" height="28" rx="8" fill="#18181B"/>
+  <text x="995" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">Akun / Masuk</text>
+
+  <!-- Hero Section -->
+  <rect x="44" y="98" width="1012" height="210" rx="14" fill="#18181B"/>
+  <rect x="74" y="122" width="150" height="22" rx="11" fill="#3F3F46"/>
+  <text x="149" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#FCD34D">KOLEKSI EDITORIAL 2026</text>
+  <text x="74" y="182" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#FFFFFF">Gaya Minimalis untuk Keseharian Modern.</text>
+  <text x="74" y="212" font-family="Arial, sans-serif" font-size="13" fill="#D4D4D8">Stok varian ukuran &amp; warna akurat secara real-time.</text>
+  <rect x="74" y="236" width="160" height="38" rx="8" fill="#9A5B36"/>
+  <text x="154" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Jelajahi Katalog -&gt;</text>
+  <rect x="690" y="118" width="150" height="170" rx="12" fill="#27272A" stroke="#52525B"/>
+  <text x="765" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#A1A1AA">Hero Visual 1</text>
+  <rect x="860" y="130" width="150" height="160" rx="12" fill="#27272A" stroke="#52525B"/>
+  <text x="935" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#A1A1AA">Hero Visual 2</text>
+
+  <!-- Categories -->
+  <text x="44" y="340" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">Kategori Pilihan</text>
+  <rect x="44" y="354" width="188" height="58" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="64" y="388" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Pakaian</text>
+  <rect x="250" y="354" width="188" height="58" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="270" y="388" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Celana</text>
+  <rect x="456" y="354" width="188" height="58" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="476" y="388" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Sepatu</text>
+  <rect x="662" y="354" width="188" height="58" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="682" y="388" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Tas</text>
+  <rect x="868" y="354" width="188" height="58" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="888" y="388" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Aksesoris</text>
+
+  <!-- Promo Banners -->
+  <rect x="44" y="430" width="496" height="72" rx="12" fill="#18181B"/>
+  <text x="68" y="463" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFFFFF">Promotional Banner 1: Koleksi Minimalis</text>
+  <text x="68" y="484" font-family="Arial, sans-serif" font-size="11" fill="#D4D4D8">Belanja Koleksi -&gt;</text>
+
+  <rect x="560" y="430" width="496" height="72" rx="12" fill="#9A5B36"/>
+  <text x="584" y="463" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#FFFFFF">Promotional Banner 2: Artisan Footwear</text>
+  <text x="584" y="484" font-family="Arial, sans-serif" font-size="11" fill="#FDE68A">Belanja Koleksi -&gt;</text>
+
+  <!-- Featured / New Arrivals / Best Sellers Grid -->
+  <text x="44" y="532" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">Produk Unggulan / Terbaru / Paling Laris</text>
+  <rect x="44" y="546" width="238" height="132" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="56" y="556" width="214" height="68" rx="6" fill="#EFECE6"/>
+  <text x="56" y="644" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">Kemeja Linen Premium</text>
+  <text x="56" y="664" font-family="Arial, sans-serif" font-size="12" fill="#9A5B36">Rp289.000  |  ★ 5.0</text>
+
+  <rect x="302" y="546" width="238" height="132" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="314" y="556" width="214" height="68" rx="6" fill="#F4ECE8"/>
+  <text x="314" y="644" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">Celana Chino Slim Fit</text>
+  <text x="314" y="664" font-family="Arial, sans-serif" font-size="12" fill="#9A5B36">Rp349.000  |  ★ 4.8</text>
+
+  <rect x="560" y="546" width="238" height="132" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="572" y="556" width="214" height="68" rx="6" fill="#E6ECF2"/>
+  <text x="572" y="644" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">Sneakers Kulit Klasik</text>
+  <text x="572" y="664" font-family="Arial, sans-serif" font-size="12" fill="#9A5B36">Rp649.000  |  ★ 4.9</text>
+
+  <rect x="818" y="546" width="238" height="132" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="830" y="556" width="214" height="68" rx="6" fill="#EDE7E1"/>
+  <text x="830" y="644" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">Tote Bag Minimalis</text>
+  <text x="830" y="664" font-family="Arial, sans-serif" font-size="12" fill="#9A5B36">Rp459.000  |  ★ 5.0</text>
+</svg>

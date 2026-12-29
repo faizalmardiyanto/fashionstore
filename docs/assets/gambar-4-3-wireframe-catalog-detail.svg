@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+  <rect width="1100" height="720" fill="#FAF9F7"/>
+
+  <!-- Left Half: Catalog Page -->
+  <rect x="24" y="24" width="516" height="672" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+  <text x="46" y="60" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">A. Halaman Katalog (/products)</text>
+  <rect x="46" y="76" width="290" height="32" rx="8" fill="#F3F1ED" stroke="#E4E4E7"/>
+  <text x="58" y="96" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Search: "Kemeja..."</text>
+  <rect x="350" y="76" width="166" height="32" rx="8" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="364" y="96" font-family="Arial, sans-serif" font-size="11" fill="#18181B">Sort: Harga Terendah v</text>
+
+  <!-- Filter Sidebar -->
+  <rect x="46" y="124" width="150" height="546" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="60" y="150" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">FILTER</text>
+  <text x="60" y="178" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#52525B">Kategori</text>
+  <rect x="60" y="188" width="122" height="24" rx="6" fill="#18181B"/>
+  <text x="70" y="204" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">Pakaian</text>
+  <text x="70" y="228" font-family="Arial, sans-serif" font-size="11" fill="#52525B">Celana / Sepatu / Tas</text>
+  <text x="60" y="264" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#52525B">Rentang Harga</text>
+  <rect x="60" y="274" width="56" height="24" rx="6" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <rect x="124" y="274" width="58" height="24" rx="6" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="60" y="326" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#52525B">Ukuran</text>
+  <rect x="60" y="336" width="28" height="24" rx="6" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="74" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">S</text>
+  <rect x="94" y="336" width="28" height="24" rx="6" fill="#18181B"/>
+  <text x="108" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF">M</text>
+  <rect x="128" y="336" width="28" height="24" rx="6" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="142" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">L</text>
+  <text x="60" y="390" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#52525B">Warna</text>
+  <circle cx="72" cy="412" r="9" fill="#18181B"/>
+  <circle cx="98" cy="412" r="9" fill="#F5F5F0" stroke="#A1A1AA"/>
+  <circle cx="124" cy="412" r="9" fill="#1E3A5F"/>
+  <circle cx="150" cy="412" r="9" fill="#9A5B36"/>
+
+  <!-- Catalog Cards -->
+  <rect x="212" y="124" width="144" height="200" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="222" y="134" width="124" height="110" rx="8" fill="#EFECE6"/>
+  <text x="222" y="266" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Kemeja Linen</text>
+  <text x="222" y="286" font-family="Arial, sans-serif" font-size="11" fill="#9A5B36">Rp289.000 ★5.0</text>
+
+  <rect x="372" y="124" width="144" height="200" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="382" y="134" width="124" height="110" rx="8" fill="#F4ECE8"/>
+  <text x="382" y="266" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Blouse Satin</text>
+  <text x="382" y="286" font-family="Arial, sans-serif" font-size="11" fill="#9A5B36">Rp319.000 ★4.8</text>
+
+  <rect x="212" y="340" width="144" height="200" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="222" y="350" width="124" height="110" rx="8" fill="#E6ECF2"/>
+  <text x="222" y="482" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Jaket Denim</text>
+  <text x="222" y="502" font-family="Arial, sans-serif" font-size="11" fill="#9A5B36">Rp549.000 ★4.9</text>
+
+  <rect x="372" y="340" width="144" height="200" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <rect x="382" y="350" width="124" height="110" rx="8" fill="#ECEAE4"/>
+  <text x="382" y="482" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#18181B">Celana Chino</text>
+  <text x="382" y="502" font-family="Arial, sans-serif" font-size="11" fill="#9A5B36">Rp349.000 ★4.7</text>
+
+  <!-- Right Half: Product Detail Page -->
+  <rect x="560" y="24" width="516" height="672" rx="16" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+  <text x="582" y="60" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#18181B">B. Detail Produk (/products/:slug)</text>
+
+  <rect x="582" y="80" width="210" height="270" rx="12" fill="#EFECE6" stroke="#E4E4E7"/>
+  <text x="687" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Main Image (3:4)</text>
+  <rect x="582" y="362" width="60" height="72" rx="8" fill="#EFECE6" stroke="#9A5B36" stroke-width="2"/>
+  <rect x="652" y="362" width="60" height="72" rx="8" fill="#E5E0D8" stroke="#E4E4E7"/>
+
+  <text x="812" y="102" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A5B36">PAKAIAN</text>
+  <text x="812" y="128" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#18181B">Kemeja Linen Relaxed</text>
+  <text x="812" y="150" font-family="Arial, sans-serif" font-size="11" fill="#52525B">★ 5.0 (1 Ulasan)</text>
+  <text x="812" y="182" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#18181B">Rp289.000</text>
+
+  <text x="812" y="216" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#52525B">Warna: Putih Gading</text>
+  <rect x="812" y="226" width="96" height="28" rx="14" fill="#18181B"/>
+  <text x="860" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF">Putih Gading</text>
+  <rect x="916" y="226" width="70" height="28" rx="14" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="951" y="244" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#18181B">Navy</text>
+
+  <text x="812" y="280" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#52525B">Ukuran:</text>
+  <rect x="812" y="290" width="38" height="30" rx="6" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="831" y="309" text-anchor="middle" font-family="Arial, sans-serif" font-size="11">S</text>
+  <rect x="856" y="290" width="38" height="30" rx="6" fill="#18181B"/>
+  <text x="875" y="309" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#FFFFFF">M</text>
+  <rect x="900" y="290" width="38" height="30" rx="6" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="919" y="309" text-anchor="middle" font-family="Arial, sans-serif" font-size="11">L</text>
+  <rect x="944" y="290" width="38" height="30" rx="6" fill="#F3F1ED" stroke="#E4E4E7"/>
+  <text x="963" y="309" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#A1A1AA" text-decoration="line-through">XL</text>
+
+  <rect x="812" y="336" width="242" height="98" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="826" y="358" font-family="Arial, sans-serif" font-size="10" fill="#15803D" font-weight="bold">SKU: KMJ-LN-M-IVR | Stok: 22 unit</text>
+  <rect x="826" y="376" width="72" height="36" rx="8" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="862" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">-  1  +</text>
+  <rect x="906" y="376" width="136" height="36" rx="8" fill="#18181B"/>
+  <text x="974" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">+ Keranjang</text>
+
+  <!-- Reviews & Related Products -->
+  <rect x="582" y="454" width="472" height="98" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="598" y="478" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">Ulasan Pelanggan (Verified Buyers)</text>
+  <text x="598" y="502" font-family="Arial, sans-serif" font-size="11" fill="#52525B">★★★★★ Rania Putri — "Bahannya sangat adem dan ukuran M pas."</text>
+
+  <rect x="582" y="566" width="472" height="106" rx="10" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="598" y="590" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">Produk Terkait (Related Products — 4 Card Grid)</text>
+  <rect x="598" y="606" width="102" height="52" rx="6" fill="#E4E4E7"/>
+  <rect x="712" y="606" width="102" height="52" rx="6" fill="#E4E4E7"/>
+  <rect x="826" y="606" width="102" height="52" rx="6" fill="#E4E4E7"/>
+  <rect x="940" y="606" width="102" height="52" rx="6" fill="#E4E4E7"/>
+</svg>

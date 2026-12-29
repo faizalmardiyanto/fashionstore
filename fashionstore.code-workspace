@@ -1,0 +1,10 @@
+{
+  "folders": [
+    { "name": "FashionStore Root", "path": "." },
+    { "name": "Backend API", "path": "backend" },
+    { "name": "Frontend UI", "path": "frontend" }
+  ],
+  "settings": {
+    "css.lint.unknownAtRules": "ignore"
+  }
+}

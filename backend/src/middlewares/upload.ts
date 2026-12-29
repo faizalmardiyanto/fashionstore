@@ -3,7 +3,9 @@ import path from 'path';
 import multer from 'multer';
 import { AppError } from '../utils/AppError';
 
-const uploadDir = path.resolve(process.cwd(), 'uploads', 'products');
+const uploadDir = process.env.VERCEL
+  ? path.join('/tmp', 'uploads', 'products')
+  : path.resolve(process.cwd(), 'uploads', 'products');
 fs.mkdirSync(uploadDir, { recursive: true });
 
 const storage = multer.diskStorage({

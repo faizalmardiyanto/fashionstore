@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540">
+  <rect width="1100" height="540" fill="#FAF9F7"/>
+  <rect x="24" y="24" width="1052" height="492" rx="16" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="2"/>
+  <text x="56" y="72" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#18181B">Gambar 4.1 — FashionStore Design System (Editorial Modern)</text>
+  <line x1="56" y1="92" x2="1044" y2="92" stroke="#E4E4E7" stroke-width="1.5"/>
+
+  <text x="56" y="128" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#52525B">1. COLOR PALETTE TOKENS</text>
+  <!-- Swatches row 1 -->
+  <rect x="56" y="146" width="145" height="82" rx="10" fill="#FAF9F7" stroke="#D4D4D8"/>
+  <text x="68" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">bg-canvas</text>
+  <text x="68" y="216" font-family="monospace" font-size="11" fill="#52525B">#FAF9F7</text>
+
+  <rect x="218" y="146" width="145" height="82" rx="10" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="230" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">bg-surface</text>
+  <text x="230" y="216" font-family="monospace" font-size="11" fill="#52525B">#FFFFFF</text>
+
+  <rect x="380" y="146" width="145" height="82" rx="10" fill="#F3F1ED" stroke="#D4D4D8"/>
+  <text x="392" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">bg-muted</text>
+  <text x="392" y="216" font-family="monospace" font-size="11" fill="#52525B">#F3F1ED</text>
+
+  <rect x="542" y="146" width="145" height="82" rx="10" fill="#18181B"/>
+  <text x="554" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">ink (Primary)</text>
+  <text x="554" y="216" font-family="monospace" font-size="11" fill="#D4D4D8">#18181B</text>
+
+  <rect x="704" y="146" width="145" height="82" rx="10" fill="#9A5B36"/>
+  <text x="716" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">accent-primary</text>
+  <text x="716" y="216" font-family="monospace" font-size="11" fill="#FDE68A">#9A5B36</text>
+
+  <rect x="866" y="146" width="178" height="82" rx="10" fill="#DCFCE7" stroke="#86EFAC"/>
+  <text x="878" y="184" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#15803D">Semantic Badges</text>
+  <text x="878" y="202" font-family="Arial, sans-serif" font-size="11" fill="#15803D">Success #15803D | Warn #B45309</text>
+  <text x="878" y="218" font-family="Arial, sans-serif" font-size="11" fill="#B91C1C">Danger #B91C1C | Info #1D4ED8</text>
+
+  <!-- Typography -->
+  <text x="56" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#52525B">2. TYPOGRAPHY &amp; UI COMPONENTS</text>
+  <rect x="56" y="290" width="480" height="196" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="76" y="328" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#18181B">Playfair Display — Editorial H1</text>
+  <text x="76" y="360" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#18181B">Plus Jakarta Sans — Section Title (16px–20px)</text>
+  <text x="76" y="388" font-family="Arial, sans-serif" font-size="13" fill="#52525B">Body copy, tabel inventaris, dan deskripsi produk (14px / 1.6)</text>
+  <text x="76" y="416" font-family="monospace" font-size="12" fill="#71717A">SKU / ORDER CODE: FS-20261212-A9F2 (Monospace)</text>
+  <rect x="76" y="436" width="150" height="34" rx="8" fill="#18181B"/>
+  <text x="151" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Primary CTA</text>
+  <rect x="238" y="436" width="150" height="34" rx="8" fill="#9A5B36"/>
+  <text x="313" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">Accent Button</text>
+
+  <!-- Status & Tokens -->
+  <rect x="560" y="290" width="484" height="196" rx="12" fill="#FAF9F7" stroke="#E4E4E7"/>
+  <text x="580" y="324" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#18181B">Status Pills &amp; Variant Selectors</text>
+  <rect x="580" y="344" width="130" height="26" rx="13" fill="#FEF3C7" stroke="#FDE68A"/>
+  <text x="645" y="361" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#B45309">PENDING_PAYMENT</text>
+  <rect x="722" y="344" width="90" height="26" rx="13" fill="#DCFCE7" stroke="#86EFAC"/>
+  <text x="767" y="361" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">DELIVERED</text>
+  <rect x="824" y="344" width="90" height="26" rx="13" fill="#DBEAFE" stroke="#93C5FD"/>
+  <text x="869" y="361" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">SHIPPED</text>
+  <rect x="926" y="344" width="96" height="26" rx="13" fill="#FEE2E2" stroke="#FCA5A5"/>
+  <text x="974" y="361" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">CANCELLED</text>
+
+  <text x="580" y="404" font-family="Arial, sans-serif" font-size="12" fill="#52525B">Size Picker States:</text>
+  <rect x="580" y="418" width="46" height="34" rx="8" fill="#FFFFFF" stroke="#D4D4D8"/>
+  <text x="603" y="439" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#18181B">S</text>
+  <rect x="636" y="418" width="46" height="34" rx="8" fill="#18181B"/>
+  <text x="659" y="439" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">M</text>
+  <rect x="692" y="418" width="46" height="34" rx="8" fill="#F3F1ED" stroke="#E4E4E7"/>
+  <text x="715" y="439" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#A1A1AA" text-decoration="line-through">XL</text>
+  <text x="752" y="439" font-family="Arial, sans-serif" font-size="11" fill="#71717A">Radius: 12px Card / 8px Input</text>
+</svg>

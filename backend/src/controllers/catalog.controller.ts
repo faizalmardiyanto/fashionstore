@@ -48,7 +48,11 @@ export async function getFilterOptions(_req: Request, res: Response, next: NextF
 export async function listProducts(req: Request, res: Response, next: NextFunction) {
   try {
     const parsed = productQuerySchema.parse(req.query);
-    const { items, meta } = await catalogService.listProducts(parsed);
+    const { items, meta } = await catalogService.listProducts({
+      ...parsed,
+      page: parsed.page ?? 1,
+      limit: parsed.limit ?? 12,
+    });
     return sendSuccess(res, items, 'Berhasil', 200, meta);
   } catch (err) {
     next(err);
